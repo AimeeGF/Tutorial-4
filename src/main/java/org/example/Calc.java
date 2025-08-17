@@ -11,4 +11,5 @@ public class Calc {
     {
         return x*y;
     }
+    public int assertEquals(2, c.subtract(4,2);
 }
